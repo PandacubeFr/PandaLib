@@ -56,7 +56,7 @@ public class CLILogger {
 	public static synchronized Logger getLogger(CLI cli) {
 		if (logger == null) {
 			logger = Logger.getLogger(""); // use root logger instead of global logger ("global" is child of root "")
-			logger.setLevel(Level.ALL);
+			logger.setLevel(Level.INFO);
 			logger.setUseParentHandlers(false); // root logger has no parent, but "just in case"
 
 			// remove default stderr handler
@@ -71,7 +71,6 @@ public class CLILogger {
 			logger.addHandler(cliLogHandler);
 			
 			Handler fileHandler = new DailyLogRotateFileHandler();
-			fileHandler.setLevel(Level.INFO);
 			fileHandler.setFormatter(new ConciseFormatter(false));
 			logger.addHandler(fileHandler);
 			
