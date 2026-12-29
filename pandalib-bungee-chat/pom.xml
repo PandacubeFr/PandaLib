@@ -18,6 +18,10 @@
             <id>spigotmc-repo</id>
             <url>https://hub.spigotmc.org/nexus/repository/public/</url>
         </repository>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
     </repositories>
 
     <dependencies>
@@ -35,9 +39,9 @@
         </dependency>
 
         <dependency>
-            <groupId>net.kyori</groupId>
-            <artifactId>adventure-platform-bungeecord</artifactId>
-            <version>4.4.1</version>
+            <groupId>com.github.BlackBaroness.adventure-bungeecord</groupId>
+            <artifactId>text-serializer-bungeecord</artifactId>
+            <version>5.0.1-5</version>
         </dependency>
     </dependencies>
 
